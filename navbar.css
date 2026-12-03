@@ -1,0 +1,91 @@
+nav a {
+    color: black;
+    text-decoration: none;
+    padding: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav a:hover {
+    color:rgb(153, 153, 153);
+}
+
+.menu {
+    list-style-type: none;
+    display: flex;
+}
+
+.menu li {
+    font-size: 16px;
+    text-decoration: none;
+    margin: 10px;
+}
+
+#toggle {
+    display: none;
+}
+
+.menu-btn {
+    display: none;
+}
+
+@media screen and (max-width: 600px) {
+    .menu {
+        display: none; /* Menu is hidden */
+        padding-top: 0;
+        margin-top: 0;
+    }
+
+    .header-container {
+        align-items: flex-start;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row-reverse;
+        width: 150px;
+    }
+
+    ul {
+        list-style-type: none;
+        background-color: #919191;
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    ul li {
+        display: flex;
+        align-items: flex-start;
+        color: white;
+        padding-bottom: 10px;
+    }
+
+    .menu-btn {
+        display: block;
+        padding-right: 8px;
+        color: #000000;
+    }
+
+    .menu-btn::after {
+        content: "\2630"; /* hamburger symbol */
+    }
+
+    #toggle:checked~.menu {
+        display: block;
+    }
+
+    #toggle:checked~.menu-btn::after {
+        content: "\2716"; /* close (x) symbol */
+    }
+
+    nav:has(#toggle:checked) {
+        /* background color changes when it has a checked #toggle */
+		background-color: #919191;     
+    }
+
+    nav:has(#toggle:checked)>.menu-btn {
+        /* font color changes when it has a checked #toggle */
+		color: white;
+    }
+}
+
