@@ -14,35 +14,77 @@
 </head>
 
 <body>
-    <div class="header-container">
-        <header>
-            <h1>
-                <a class="page-title" href="index.html" target="_self">Two Coffee Beans</a>
-            </h1>
-        </header>
-        <nav class="navbar">
-            <input type="checkbox" id="toggle">
-            <label for="toggle" class="menu-btn"></label>
-            <ul class="menu">
-                <li>
-                    <span class="fa fa-home"></span>
-                    <a href="index.html" target="_self">Home</a>
-                </li>
-                <li>
-                    <span class="fa-solid fa-mug-saucer"></span>
-                    <a href="menu.html" target="_self">Menu</a>
-                </li>
-                <li>
-                    <span class="fa fa-envelope"></span>
-                    <a href="contact.html" target="_self">Contact</a>
-                </li>
-            </ul>
-        </nav>
+    <div class="hero-section">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="coffee-pour.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+            <!-- Subtitles Track -->
+            <track src="subtitles.vtt" kind="captions" srclang="en" label="English" default>
+        </video>
+        <div class="header-container">
+            <header>
+                <h1>
+                    <a class="page-title" href="index.html" target="_self">Two Coffee Beans</a>
+                </h1>
+            </header>
+            <nav class="navbar">
+                <input type="checkbox" id="toggle">
+                <label for="toggle" class="menu-btn"></label>
+                <ul class="menu">
+                    <li>
+                        <span class="fa fa-home"></span>
+                        <a href="index.html" target="_self">Home</a>
+                    </li>
+                    <li>
+                        <span class="fa-solid fa-mug-saucer"></span>
+                        <a href="menu.html" target="_self">Menu</a>
+                    </li>
+                    <li>
+                        <span class="fa fa-envelope"></span>
+                        <a href="contact.html" target="_self">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
     </div>
-    <main></main>
+    <main>
+        <div id="background">
+            <div id="outer-hours-container">
+                <div id="inner-hours-container">
+                    <h2 id="shop-hours">Shop Hours</h2>
+                    <p>Mon-Fri</p>
+                    <p>7:00am - 5:00pm</p>
+                    <p>Saturday</p>
+                    <p>7:00am - 4:00pm</p>
+                    <p>Sunday</p>
+                    <p>7:00am - 3:00pm</p>
+                </div>
+            </div>
+            <div id="about-container">
+                <div id="about-card">
+                    <h3>About Us</h3>
+                    <p>Founded in 1880, our family-owned coffee shop has spent
+                        over a century pouring heart, heritage, and genuine hospitality
+                        into every cup. Passed down through generations, our business is
+                        built on a simple promise: never cut corners and always take pride
+                        in the craft. From carefully sourcing quality beans and roasting
+                        in small batches to dialing in every espresso pull and pour-over,
+                        we treat each drink as a reflection of our family’s name. When you
+                        visit us online or stop by in person, you are stepping into a story
+                        shaped by decades of early mornings, neighborhood connections, and
+                        timeless tradition. We believe coffee is more than a daily routine—it’s
+                        a moment to slow down, connect, and feel right at home. Whether you are
+                        ordering whole beans for your kitchen table or planning your next morning
+                        stop, we’re honored to share our family’s passion with yours.</p>
+                </div>
+            </div>
+        </div>
+    </main>
     <footer>
+        <p>Two Coffee Beans</p>
         <p>&copy;2026</p>
     </footer>
     <script src="script.js"></script>
 </body>
+
 </html>
