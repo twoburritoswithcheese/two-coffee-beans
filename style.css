@@ -32,6 +32,8 @@
     padding-top: 20px;
     padding-bottom: 5px;
     backdrop-filter: blur(5px);
+    background-color: rgb(255,228,196,0.3);
+    color: #363636; 
 }
 
 .hero-section {
@@ -59,11 +61,12 @@ video::cue {
 footer {
     display: flex;
     justify-content: center;
-    height: 20px;
+    height: 3em;
+    font-size: 18px;
 }
 
 #background {
-    background-color: rgb(235, 224, 211);
+    background-color: bisque;
     padding-top: 50px;
 }
 
@@ -77,6 +80,7 @@ footer {
     padding: 10px;
     padding-bottom: 40px;
     margin-bottom: 60px;
+    background-color: rgb(255, 255, 255);
 }
 
 @media screen and (max-width: 599px) {
@@ -110,7 +114,7 @@ footer {
     display: flex;
     justify-content: center;
     justify-self: center;
-    background-color:rgb(51, 80, 31);
+    background-color:rgb(55, 121, 58);
     background-repeat: no-repeat;
     height: 100vh;
     width: 100%;
@@ -125,7 +129,7 @@ footer {
     flex-direction: column;
     align-items: center;
     font-family: Arial, Helvetica, sans-serif;
-    color: white;
+    color: #ffffff;
     width: 60em;
     height: 30em;
     backdrop-filter:brightness(75%);
@@ -201,6 +205,45 @@ h3 {
     }
 }
 
+/*============ Menu page below =============*/
+
+#menu-title h1 {
+    display: flex;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 2em;
+    background-color: aquamarine;
+}
+
+
+#filter-container {
+    border-style: solid;
+    border-width: 1px;
+    border-color: #919191;
+    background-color: beige;
+    height: 3.5em;
+    width: 100%;
+}
+
+#hot-box {
+    border: solid;
+    height: 30px;
+}
+
+#cold-box {
+    border: solid;
+    height: 30px;
+}
+
+#pastries-box {
+    border: solid;
+    height: 30px;
+}
+
+#sandwiches-box {
+    border: solid;
+    height: 30px;
+}
 
 
 

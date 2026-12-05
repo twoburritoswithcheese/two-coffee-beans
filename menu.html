@@ -39,10 +39,36 @@
             </ul>
         </nav>
     </div>
-    <main></main>
+    <main>
+        <div id="menu-title">
+            <h1>Menu</h1>
+        </div>
+        <div id="menu-container">
+            <div id="filter-container">
+                <label for="menu-filter">Filter by category</label>
+                <select name="menu-filter" id="menu-filter">
+                    <option value=""></option>
+                    <option value="hot-drinks">Hot Drinks</option>
+                    <option value="cold-drinks">Cold Drinks</option>
+                    <option value="pastries">Pastries</option>
+                    <option value="sandwiches">Sandwiches</option>
+                </select>
+                <button id="filterBtn">Clear Filter</button>
+            </div>
+            <div id="categories-box">
+                <div id="hot-box">
+                    hot-drinks
+                    <div class="item-card"></div>
+                </div>
+                <div id="cold-box">cold drinks</div>
+                <div id="pastries-box">pastries</div>
+                <div id="sandwiches-box">sandwiches</div>
+            </div>
+        </div>
+    </main>
     <footer>
-        <p>&copy;2026</p>
+        <p>Two Coffee Beans &copy;2026</p>
     </footer>
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
