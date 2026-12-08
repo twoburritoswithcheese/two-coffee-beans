@@ -43,7 +43,7 @@
         <div id="menu-title">
             <h1>Menu</h1>
         </div>
-        <div id="menu-container">
+        <div id="main-container">
             <div id="filter-container">
                 <label for="menu-filter" id="menu-label">Filter by category</label>
                 <select name="menu-filter" id="menu-filter">
@@ -56,15 +56,25 @@
                 <button id="filter-btn">Clear Filter</button>
             </div>
             <div id="white-space"></div>
-            <div class="menu-container" id="menu-div">
-               <!-- menu items displayed here -->
+            <div class="menu-container">
+                <div class="menu-items" id="menu-div">
+                <!-- menu items displayed here -->
+                </div>
+                <dialog id="order-dialog">
+                    <p id="item-name"></p>
+                    <p id="item-description"></p>
+                    <p id="item-price"></p>
+                    <button id="confirm-btn">Confirm</button>
+                    <button id="cancel-btn">Cancel</button>
+                </dialog>
             </div>
         </div>
     </main>
     <footer>
         <p>Two Coffee Beans &copy;2026</p>
     </footer>
-    <script src="script.js" defer>
+    <script src="script.js">
+        document.addEventListener("DOMContentLoaded", listMenuItems)
     </script>
 </body>
 </html>
