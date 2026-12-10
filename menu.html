@@ -23,7 +23,7 @@
         <nav class="navbar">
             <input type="checkbox" id="toggle">
             <label for="toggle" class="menu-btn"></label>
-            <ul class="menu">
+            <ul class="menu-ul">
                 <li>
                     <span class="fa fa-home"></span>
                     <a href="index.html" target="_self">Home</a>
@@ -39,8 +39,8 @@
             </ul>
         </nav>
     </div>
-    <main>
-        <div id="menu-title">
+    <main id="menu-main">
+        <div class="sub-title">
             <h1>Menu</h1>
         </div>
         <div id="main-container">
@@ -73,8 +73,6 @@
     <footer>
         <p>Two Coffee Beans &copy;2026</p>
     </footer>
-    <script src="script.js">
-        document.addEventListener("DOMContentLoaded", listMenuItems)
-    </script>
+    <script src="script.js" defer></script>
 </body>
 </html>

@@ -23,7 +23,7 @@
         <nav class="navbar">
             <input type="checkbox" id="toggle">
             <label for="toggle" class="menu-btn"></label>
-            <ul class="menu">
+            <ul class="menu-ul">
                 <li>
                     <span class="fa fa-home"></span>
                     <a href="index.html" target="_self">Home</a>
@@ -39,9 +39,30 @@
             </ul>
         </nav>
     </div>
-    <main></main>
+    <main id="contact-main">
+        <div class="sub-title">
+            <h1>Contact Us</h1>
+        </div>
+        <div id="contact-container">
+            <div id="form-container">
+                <form id="contact-form" method="GET">
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" autocomplete="off" required><br>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" autocomplete="off" required><br>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" required></textarea><br>
+                    <input type="submit" id="send-btn" value="Send">
+                    <div id="error-container">
+                        <ul id="errorMessage"></ul>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
     <footer>
         <p>Two Coffee Beans &copy;2026</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>

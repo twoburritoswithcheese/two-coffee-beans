@@ -58,7 +58,7 @@ const menuItems = [
     {
         type: "pastries",
         name: "Croissant",
-        description: "Croissant. Butter croissant with soft, flaky layers and brown crust. Baked fresh daily.",
+        description: "Butter croissant with soft, flaky layers and brown crust. Baked fresh daily.",
         price: "$1.99",
         image: "pastries_1.jpeg"
     },
@@ -114,16 +114,34 @@ const menuItems = [
 ];
 
 
+// ============== Menu Page =================
+
+
 // menu filter
 const category = document.getElementById("menu-filter");
-category.addEventListener('change', listMenuItems);
 
-// clear filter button
+if (category) {
+    
+    category.addEventListener('change', listMenuItems);
+}
+
+// filter button
 const filterBtn = document.getElementById("filter-btn");
-filterBtn.addEventListener('click', clearFilter);
 
-document.addEventListener('DOMContentLoaded', listMenuItems);
+if (filterBtn) {
 
+    filterBtn.addEventListener('click', clearFilter);
+}
+
+const menuPage = document.getElementById("menu-main");
+
+// run code if on the menu page
+if (menuPage) {
+
+    document.addEventListener('DOMContentLoaded', listMenuItems);
+}
+
+// determines which items to display on menu page
 function listMenuItems() {
 
     if (category.value) {
@@ -146,7 +164,7 @@ function clearFilter() {
     category.value = "";
 }
 
-// takes in a list and a selected div as parameters
+// takes in a list as parameter
 // creates a new card for each item
 function displayItems(listOfItems) {
     const menuDiv = document.getElementById("menu-div");
@@ -215,8 +233,82 @@ function displayItems(listOfItems) {
                 };
 
             });
+
             document.dispatchEvent(orderEvent);
         });
+
         menuDiv.appendChild(itemCard);
     });
+};
+
+
+// ============== Contact Page =================
+
+const contactPage = document.getElementById("contact-main");
+
+// run code if on the contact page
+if (contactPage) {
+    
+    let sendButton = document.getElementById("send-btn");
+    sendButton.addEventListener('click', runForm);
+
+    
+    function runForm(event) {
+
+        const name = document.getElementById("name").value;
+        const email = document.getElementById("email").value;
+        const message = document.getElementById("message").value;
+
+        // collect all errors if any
+        let errorList = validateInput(name, email, message);
+
+        // display each error on screen
+        if (errorList.length > 0) {
+            let ul = document.getElementById("errorMessage");
+            ul.innerHTML = "";
+
+            for (let i = 0; i < errorList.length; i++) {
+                let li = document.createElement("li");
+                li.innerHTML = errorList[i];
+                ul.appendChild(li);
+            }
+
+            event.preventDefault();
+        } else {
+
+            // display message-sent banner
+            const oldElement = document.getElementById("form-container");
+
+            const newElement = document.createElement("div");
+            newElement.className = "message-sent";
+            newElement.innerHTML = `
+            <h2>Message Sent</h2>
+            <img src="coffee-cup-320w.jpg">
+            `;
+            oldElement.replaceWith(newElement);
+        }
+    };
+
+    function validateInput(name, email, message) {
+        let errorMsgs = [];
+
+        const nameRegex = /^[a-zA-Z ]+$/;
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        const messageRegex = /^[a-zA-Z0-9\s.,!?'"()-]{1,500}$/;
+
+        if (!nameRegex.test(name)) {
+            errorMsgs.push(" Missing Name");
+        }; 
+        
+        if (!emailRegex.test(email)) {
+            errorMsgs.push(" Enter valid e-mail")
+        };
+
+        if (!messageRegex.test(message)) {
+            errorMsgs.push(" Please enter a message");
+        };
+
+        return errorMsgs;
+    }
+
 };
